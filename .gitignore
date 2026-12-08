@@ -1,0 +1,22 @@
+# Signing keys — never commit
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.idx
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Node (Bubblewrap CLI)
+node_modules/
